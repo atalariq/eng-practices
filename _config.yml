@@ -1,1 +1,16 @@
 theme: jekyll-theme-primer
+title: Google Engineering Practices
+repository: atalariq/eng-practices
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+exclude:
+  - scripts
+  - TRANSLATION_GUIDE.md
+  - TRANSLATION_GLOSSARY.md
+  - TRANSLATION_QA.json
+  - TRANSLATION_STATUS.md
+
+url: https://www.atalariq.dev
+baseurl: /eng-practices
