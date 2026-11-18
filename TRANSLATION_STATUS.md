@@ -4,7 +4,7 @@ Tanggal pemeriksaan: 2026-11-17. Acuan upstream resmi: `3bb3ec25b3b0199f4940b1aa
 
 Seluruh **14/14 halaman Markdown sumber** memiliki padanan lengkap di `id/`, termasuk README, panduan developer/reviewer, dan halaman keadaan darurat. Sumber Inggris serta workflow publikasi dipertahankan. Konfigurasi menambahkan plugin Jekyll standar untuk Markdown tanpa front matter, halaman README, dan tautan relatif; layout Indonesia menggunakan stylesheet Primer yang sama dan atribut bahasa `id`. README Indonesia tersedia di `/id/` ketika dibangun Jekyll. Tautan sumber memakai commit tetap; header navigasi mengikuti base URL situs.
 
-Status seluruh halaman: diterjemahkan dan diperiksa AI, belum ditinjau manusia. Persentase cakupan tidak berarti sertifikasi mutu atau review independen. Unit ini belum dipublikasikan dan build situs dicatat terpisah dalam laporan QA.
+Status seluruh halaman: diterjemahkan dan diperiksa AI, belum ditinjau manusia. Persentase cakupan tidak berarti sertifikasi mutu atau review independen. Status publikasi terbaru tercatat di bagian publikasi terverifikasi di bawah.
 
 Penulis asli: Google dan kontributor Google Engineering Practices. Perubahan: terjemahan bahasa Indonesia oleh Codex (AI) untuk fork `atalariq`; sumber Inggris tidak diubah. Materi dan terjemahannya menggunakan [CC-BY-3.0](https://creativecommons.org/licenses/by/3.0/); lihat [LICENSE](LICENSE). Terjemahan komunitas ini tidak menyiratkan dukungan resmi Google.
 
@@ -39,3 +39,7 @@ Build ulang dari checkout tujuan (termasuk landing page Indonesia) berhasil; aud
 ## Review independen 2026-11-18
 
 Agent Codex terpisah membaca seluruh 14 pasangan sumber/terjemahan. Tidak ditemukan penghilangan penjelasan atau perubahan kewajiban/negasi; satu koreksi minor membedakan deprecated dari penghentian dukungan telah diterapkan. Review ini dilakukan oleh AI dengan engine Codex yang sama, bukan manusia atau engine berbeda. Workflow publikasi kini memakai action yang dipin ke commit dan konfigurasi fork `/eng-practices`.
+
+## Publikasi terverifikasi 2026-11-18
+
+Commit `e32fa76` telah dipublikasikan oleh [workflow GitHub Pages](https://github.com/atalariq/eng-practices/actions/runs/44229637901) yang berhasil. [Situs Indonesia](https://www.atalariq.dev/eng-practices/) serta seluruh 14 halaman terjemahan mengembalikan HTTP 200 dan atribut bahasa `id`. HTTPS diaktifkan. Domain ini diwarisi dari pengaturan Pages akun; tidak ada perubahan DNS atau repository situs pribadi.
