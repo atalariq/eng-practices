@@ -12,6 +12,8 @@ Kata “kami”, ketentuan internal, dan status acuan resmi di dalam isi merujuk
 
 Pemeriksaan terukur: `python3 scripts/check-translation.py`. Manifest `TRANSLATION_QA.json` mencatat pemetaan dan hash sumber. Script memeriksa cakupan, hash, heading, anchor sumber, blok kode, target tautan, serta tautan lokal. Pemeriksaan ini tidak membuktikan seluruh nuansa makna; perbandingan makna dilakukan AI dan tetap terbuka untuk kritik pembaca.
 
+Model branch: `master` mencerminkan upstream tanpa perubahan. Terjemahan, workflow publikasi, dan perbaikan hanya masuk ke branch `indonesian`. Pembaruan upstream masuk melalui merge `upstream/master` ke `indonesian`.
+
 Pemeliharaan: periksa upstream per kuartal, tandai halaman terdampak sebagai perlu pembaruan, dan tangani koreksi makna serius tanpa menunggu jadwal. Laporkan melalui [GitHub Issues fork](https://github.com/atalariq/eng-practices/issues), dengan path halaman, kutipan, penjelasan masalah, dan sumber pembanding. Audit ulang lisensi/kredit sebelum memakai karya penerjemah lain.
 
 Pedoman editorial mengikuti kebijakan 1.0 yang disusun dalam workspace Comprehensive Rust; salinan mandiri tersedia di TRANSLATION_GUIDE.md dan TRANSLATION_GLOSSARY.md.
