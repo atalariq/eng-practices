@@ -1,6 +1,6 @@
 # Status terjemahan Indonesia
 
-Tanggal pemeriksaan: 2026-11-17. Acuan upstream resmi: `3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c` (HEAD diverifikasi dengan git ls-remote).
+Tanggal pemeriksaan: 2026-12-27. Acuan upstream resmi: `3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c` (HEAD diverifikasi dengan git ls-remote).
 
 Seluruh **14/14 halaman Markdown sumber** memiliki padanan lengkap di `id/`, termasuk README, panduan developer/reviewer, dan halaman keadaan darurat. Sumber Inggris serta workflow publikasi dipertahankan. Konfigurasi menambahkan plugin Jekyll standar untuk Markdown tanpa front matter, halaman README, dan tautan relatif; layout Indonesia menggunakan stylesheet Primer yang sama dan atribut bahasa `id`. README Indonesia tersedia di `/id/` ketika dibangun Jekyll. Tautan sumber memakai commit tetap; header navigasi mengikuti base URL situs.
 
@@ -39,6 +39,10 @@ Build ulang dari checkout tujuan (termasuk landing page Indonesia) berhasil; aud
 ## Review independen 2026-11-18
 
 Agent Codex terpisah membaca seluruh 14 pasangan sumber/terjemahan. Tidak ditemukan penghilangan penjelasan atau perubahan kewajiban/negasi; satu koreksi minor membedakan deprecated dari penghentian dukungan telah diterapkan. Review ini dilakukan oleh AI dengan engine Codex yang sama, bukan manusia atau engine berbeda. Workflow publikasi kini memakai action yang dipin ke commit dan konfigurasi fork `/eng-practices`.
+
+## Revisi bahasa 2026-12-27
+
+Upstream belum berubah. Seluruh halaman dibaca ulang dengan Claude Code, dan agen Claude terpisah membaca 12 halaman panduan secara berpasangan. Hasilnya 29 temuan, tidak ada yang berat; koreksinya sudah diterapkan. Perubahan makna yang terpenting: “imagined improvement” kini menjadi peningkatan yang hanya semu, dan reviewer (bukan CL) yang harus kompeten. Ini review AI, bukan manusia.
 
 ## Publikasi terverifikasi 2026-11-18
 

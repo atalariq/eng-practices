@@ -2,7 +2,7 @@
   "language": "id",
   "source_repository": "https://github.com/google/eng-practices",
   "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
-  "checked_date": "2026-11-17",
+  "checked_date": "2026-12-27",
   "pages": [
     {
       "source": "README.md",
@@ -18,7 +18,13 @@
       "source_sha256": "f1231472e6769e01558d0d67c54291e5a5a66f0ee798297dd057e78439269675",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/developer/handling-comments.md",
@@ -34,7 +40,13 @@
       "source_sha256": "10421c370a34c711809c100d74e40792131c2da7caa138f1415dd8bf787cbefa",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/developer/small-cls.md",
@@ -42,7 +54,13 @@
       "source_sha256": "6bc55ce9a752bbb26df430a55cd12014beee684ed04e94841989ac86558817c9",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/emergencies.md",
@@ -50,7 +68,13 @@
       "source_sha256": "f6123a06a6a86b938fccdc45fc26c1e1cc28fa9efa5ac5223a7a1c490061acb6",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/index.md",
@@ -58,7 +82,13 @@
       "source_sha256": "c1f1f98dde14d0bbc501084d6b2288a0c7fde7b2e7268bdb1e5a3b91df26f187",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/comments.md",
@@ -66,7 +96,13 @@
       "source_sha256": "35118ebf2eec64df1f3b26897dcd3b0a575959479d7b7198adf53585efa131eb",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/index.md",
@@ -82,7 +118,13 @@
       "source_sha256": "0a6643fc4ce2bc73e4d7a4ac01df694085adf9bd70cb499c5e8645dfd8c1f839",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/navigate.md",
@@ -90,7 +132,13 @@
       "source_sha256": "6742ba45208ef35af6dd5d0a70529ef5f489cfbb96fa673eb5e29f30600007ac",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/pushback.md",
@@ -98,7 +146,13 @@
       "source_sha256": "a6eeefeee0f786c57f74b69125605f08eb2d948daed7cce001b4fa56d0f82963",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/speed.md",
@@ -106,7 +160,13 @@
       "source_sha256": "06d02508ad748ed983d292d0494d5ed108f85c9482494cdc9ca73738e3767dca",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     },
     {
       "source": "review/reviewer/standard.md",
@@ -114,7 +174,13 @@
       "source_sha256": "c37144f9f8880092c3d48cd22a4e4ce30dbdefa4f4b2612a3c37b2a4bd838ae2",
       "source_commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
       "status": "ai-reviewed",
-      "human_review": false
+      "human_review": false,
+      "revision": {
+        "date": "2026-12-27",
+        "engine": "Claude Code (Opus 5.6)",
+        "independent_review": "separate Claude agent",
+        "human_review": false
+      }
     }
   ],
   "independent_review": {
