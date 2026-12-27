@@ -14,7 +14,7 @@ Code review adalah proses ketika seseorang selain penulis suatu kode memeriksa k
 
 Di Google, kami menggunakan code review untuk menjaga kualitas kode dan produk kami.
 
-Dokumentasi ini merupakan penjelasan acuan resmi tentang proses dan kebijakan code review Google.
+Dokumentasi ini merupakan acuan resmi tentang proses dan kebijakan code review Google.
 
 Halaman ini memberikan gambaran umum proses code review kami. Ada dua dokumen besar lain yang menjadi bagian dari panduan ini:
 
@@ -42,7 +42,7 @@ Secara umum, carilah reviewer *terbaik* yang mampu menanggapi permintaan review 
 
 Reviewer terbaik adalah orang yang dapat memberikan review paling menyeluruh dan tepat untuk kode yang Anda tulis. Biasanya, orang tersebut adalah pemilik kode, yang belum tentu sama dengan orang-orang dalam berkas OWNERS. Terkadang, Anda perlu meminta orang yang berbeda untuk meninjau bagian CL yang berbeda.
 
-Jika Anda menemukan reviewer yang ideal tetapi ia tidak tersedia, setidaknya sertakan ia sebagai CC pada perubahan Anda.
+Jika Anda menemukan reviewer yang ideal tetapi ia tidak tersedia, setidaknya cantumkan namanya di CC perubahan Anda.
 
 ### Review Langsung dan Pair Programming {#in_person}
 

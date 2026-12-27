@@ -12,7 +12,7 @@ title: "Keadaan Darurat"
 
 # Keadaan Darurat
 
-Terkadang, ada CL darurat yang harus melewati seluruh proses code review secepat mungkin.
+Terkadang, ada CL darurat yang harus menjalani seluruh proses code review secepat mungkin.
 
 ## Apa yang Termasuk Keadaan Darurat? {#what}
 
@@ -31,15 +31,15 @@ Untuk memperjelas, hal-hal berikut *bukan* keadaan darurat:
 - Semua reviewer berada di zona waktu lain yang sedang malam, atau sedang mengikuti kegiatan di luar kantor.
 - Hari Jumat sudah hampir berakhir dan akan menyenangkan jika CL ini masuk sebelum developer berangkat menikmati akhir pekan.
 - Manajer mengatakan review harus selesai dan CL harus dimasukkan hari ini karena [soft deadline, bukan hard deadline](#deadlines).
-- Melakukan rollback CL yang menyebabkan test gagal atau build rusak.
+- Me-rollback CL yang menyebabkan test gagal atau build rusak.
 
 Dan sebagainya.
 
 ## Apa Itu Hard Deadline? {#deadlines}
 
-Hard deadline adalah tenggat yang jika terlewat akan menyebabkan **sesuatu yang sangat merugikan**. Contohnya:
+Hard deadline adalah tenggat yang jika terlewat akan mendatangkan **bencana**. Contohnya:
 
-- CL harus diserahkan sebelum tanggal tertentu untuk memenuhi kewajiban kontrak.
+- CL harus dimasukkan sebelum tanggal tertentu untuk memenuhi kewajiban kontrak.
 - Produk Anda akan gagal total di pasar jika tidak dirilis sebelum tanggal tertentu.
 - Beberapa produsen hardware hanya mengirimkan hardware baru sekali setahun. Melewatkan tenggat penyerahan kode kepada mereka dapat berakibat sangat merugikan, tergantung jenis kode yang ingin Anda kirimkan.
 
@@ -47,4 +47,4 @@ Menunda rilis selama seminggu bukanlah bencana. Melewatkan konferensi penting mu
 
 Sebagian besar tenggat adalah soft deadline, bukan hard deadline. Tenggat tersebut mencerminkan keinginan agar fitur selesai pada waktu tertentu. Tenggat ini penting, tetapi Anda sebaiknya tidak mengorbankan code health untuk memenuhinya.
 
-Jika siklus rilis Anda panjang, beberapa minggu, Anda mungkin tergoda mengorbankan kualitas code review agar fitur bisa masuk sebelum siklus berikutnya. Namun, jika berulang, pola ini sering membuat proyek menumpuk technical debt yang sulit ditangani. Jika developer rutin menyerahkan CL menjelang akhir siklus yang “harus masuk” hanya dengan review sepintas, tim sebaiknya mengubah prosesnya agar perubahan fitur besar dilakukan pada awal siklus dan memiliki cukup waktu untuk review yang baik.
+Jika siklus rilis Anda panjang (beberapa minggu), Anda mungkin tergoda mengorbankan kualitas code review agar fitur bisa masuk sebelum siklus berikutnya. Namun, jika berulang, pola ini sering membuat proyek menumpuk technical debt yang sulit ditangani. Jika developer rutin memasukkan CL menjelang akhir siklus yang “harus masuk” hanya dengan review sepintas, tim sebaiknya mengubah prosesnya agar perubahan fitur besar dilakukan pada awal siklus dan memiliki cukup waktu untuk review yang baik.

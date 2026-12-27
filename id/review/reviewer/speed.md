@@ -26,9 +26,9 @@ Ketika code review lambat, beberapa hal terjadi:
 
 Jika Anda tidak sedang mengerjakan tugas yang membutuhkan fokus, **sebaiknya lakukan code review tidak lama setelah permintaannya masuk.**
 
-**Satu hari kerja adalah waktu maksimum yang sebaiknya dibutuhkan untuk merespons** permintaan code review, yaitu sebagai pekerjaan pertama keesokan paginya.
+**Respons sebaiknya diberikan paling lambat dalam satu hari kerja** setelah permintaan code review masuk, yaitu sebagai pekerjaan pertama keesokan paginya.
 
-Dengan mengikuti panduan ini, CL pada umumnya seharusnya dapat melewati beberapa putaran review, jika diperlukan, dalam satu hari.
+Dengan mengikuti panduan ini, CL pada umumnya seharusnya dapat menjalani beberapa putaran review, jika diperlukan, dalam satu hari.
 
 ## Kecepatan dan Interupsi {#interruption}
 
@@ -38,7 +38,7 @@ Sebaliknya, tunggu titik jeda dalam pekerjaan sebelum merespons permintaan revie
 
 ## Respons Cepat {#responses}
 
-Ketika membahas kecepatan code review, yang kami maksud adalah waktu *respons*, bukan lamanya CL melewati seluruh review hingga dimasukkan. Idealnya, seluruh proses juga cepat. Namun, **kecepatan *setiap respons* bahkan lebih penting daripada kecepatan proses secara keseluruhan.**
+Ketika membahas kecepatan code review, yang kami maksud adalah waktu *respons*, bukan lamanya CL menjalani seluruh review hingga dimasukkan. Idealnya, seluruh proses juga cepat. Namun, **kecepatan *setiap respons* bahkan lebih penting daripada kecepatan proses secara keseluruhan.**
 
 Meskipun terkadang seluruh *proses* review membutuhkan waktu lama, respons reviewer yang cepat sepanjang proses sangat mengurangi frustrasi developer terhadap code review yang “lambat”.
 
@@ -70,12 +70,12 @@ Jika CL *tidak dapat* dipecah menjadi beberapa CL kecil dan Anda tidak punya wak
 
 ## Perbaikan Code Review dari Waktu ke Waktu {#time}
 
-Jika Anda mengikuti panduan ini dan melakukan code review dengan ketat, proses code review secara keseluruhan seharusnya cenderung semakin cepat. Developer belajar apa yang dibutuhkan untuk kode yang sehat dan mengirim CL yang sudah bagus sejak awal, sehingga waktu review semakin singkat. Reviewer belajar merespons dengan cepat tanpa menambah latency yang tidak perlu dalam proses review. Namun, **jangan mengorbankan [standar code review](standard.md) atau kualitas demi perkiraan peningkatan laju kemajuan**&mdash;dalam jangka panjang, hal itu sebenarnya tidak mempercepat apa pun.
+Jika Anda mengikuti panduan ini dan melakukan code review dengan ketat, proses code review secara keseluruhan seharusnya cenderung semakin cepat. Developer belajar apa yang dibutuhkan untuk kode yang sehat dan mengirim CL yang sudah bagus sejak awal, sehingga waktu review semakin singkat. Reviewer belajar merespons dengan cepat tanpa menambah latency yang tidak perlu dalam proses review. Namun, **jangan mengorbankan [standar code review](standard.md) atau kualitas demi peningkatan laju kemajuan yang hanya semu**&mdash;dalam jangka panjang, hal itu sebenarnya tidak mempercepat apa pun.
 
 <a id="emergencies"></a>
 
 ## Keadaan Darurat
 
-Ada pula [keadaan darurat](../emergencies.md) ketika CL harus melewati *seluruh* proses review dengan sangat cepat dan panduan kualitas dilonggarkan. Namun, lihat [Apa yang Termasuk Keadaan Darurat?](../emergencies.md#what) untuk mengetahui situasi yang benar-benar termasuk keadaan darurat dan yang tidak.
+Ada pula [keadaan darurat](../emergencies.md) ketika CL harus menjalani *seluruh* proses review dengan sangat cepat dan panduan kualitas dilonggarkan. Namun, lihat [Apa yang Termasuk Keadaan Darurat?](../emergencies.md#what) untuk mengetahui situasi yang benar-benar termasuk keadaan darurat dan yang tidak.
 
 Berikutnya: [Menulis Komentar Code Review](comments.md)

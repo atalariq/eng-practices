@@ -36,7 +36,7 @@ Fungsionalitas juga sangat penting diperhatikan ketika CL memuat **parallel prog
 
 ## Kompleksitas
 
-Apakah CL lebih kompleks daripada yang diperlukan? Periksa pada setiap tingkat CL: apakah suatu baris terlalu kompleks? Apakah fungsi terlalu kompleks? Apakah class terlalu kompleks? “Terlalu kompleks” biasanya berarti **“tidak dapat dipahami dengan cepat oleh pembaca kode”**. Ini juga dapat berarti **“developer kemungkinan akan menambahkan bug ketika mencoba memanggil atau mengubah kode ini”**.
+Apakah CL lebih kompleks daripada yang diperlukan? Periksa pada setiap tingkat CL: apakah suatu baris terlalu kompleks? Apakah fungsi terlalu kompleks? Apakah class terlalu kompleks? “Terlalu kompleks” biasanya berarti **“tidak dapat dipahami dengan cepat oleh pembaca kode”**. Ini juga dapat berarti **“developer kemungkinan akan memunculkan bug ketika mencoba memanggil atau mengubah kode ini”**.
 
 Salah satu bentuk kompleksitas adalah **over-engineering**, ketika developer membuat kode lebih generik daripada yang diperlukan atau menambahkan fungsionalitas yang belum dibutuhkan sistem. Reviewer sebaiknya sangat waspada terhadap over-engineering. Dorong developer menyelesaikan masalah yang diketahui perlu diselesaikan *sekarang*, bukan masalah yang menurut perkiraan developer *mungkin* perlu diselesaikan nanti. Masalah masa depan sebaiknya diselesaikan setelah benar-benar muncul dan bentuk serta kebutuhannya terlihat nyata.
 
@@ -102,7 +102,7 @@ Secara umum, periksa *setiap* baris kode yang ditugaskan kepada Anda untuk ditin
 
 Jika kode terlalu sulit dibaca dan hal ini memperlambat review, beri tahu developer dan tunggu mereka memperjelasnya sebelum Anda mencoba meninjau. Di Google, kami merekrut software engineer yang hebat, dan Anda salah satunya. Jika Anda tidak memahami kodenya, kemungkinan besar developer lain juga tidak. Karena itu, meminta developer memperjelas kode juga membantu developer di masa depan memahaminya.
 
-Jika Anda memahami kode tetapi merasa tidak kompeten untuk meninjau bagian tertentu, [pastikan ada reviewer](#every-line-exceptions) pada CL yang kompeten, terutama untuk persoalan kompleks seperti privacy, security, concurrency, accessibility, internationalization, dan sebagainya.
+Jika Anda memahami kode tetapi merasa tidak kompeten untuk meninjau bagian tertentu, [pastikan ada reviewer](#every-line-exceptions) yang kompeten pada CL tersebut, terutama untuk persoalan kompleks seperti privacy, security, concurrency, accessibility, internationalization, dan sebagainya.
 
 ### Pengecualian {#every-line-exceptions}
 

@@ -16,7 +16,7 @@ Tujuan utama code review adalah memastikan code health codebase Google secara ke
 
 Untuk mencapainya, sejumlah trade-off perlu diseimbangkan.
 
-Pertama, developer harus dapat _membuat kemajuan_ dalam pekerjaannya. Jika Anda tidak pernah memasukkan perbaikan ke codebase, codebase tidak akan pernah membaik. Selain itu, jika reviewer mempersulit masuknya _setiap_ perubahan, developer akan kehilangan dorongan untuk melakukan perbaikan berikutnya.
+Pertama, developer harus dapat _membuat kemajuan_ dalam pekerjaannya. Jika Anda tidak pernah memasukkan perbaikan ke codebase, codebase tidak akan pernah membaik. Selain itu, jika reviewer mempersulit masuknya perubahan _apa pun_, developer akan kehilangan dorongan untuk melakukan perbaikan berikutnya.
 
 Di sisi lain, reviewer bertugas memastikan setiap CL memiliki kualitas yang tidak membuat code health codebase secara keseluruhan menurun seiring waktu. Ini tidak selalu mudah, karena codebase sering memburuk akibat penurunan kecil pada code health yang terus terjadi, terutama ketika tim dikejar waktu dan merasa harus mengambil jalan pintas untuk mencapai tujuannya.
 
@@ -24,11 +24,11 @@ Reviewer juga memiliki kepemilikan dan tanggung jawab atas kode yang ditinjaunya
 
 Karena itu, berikut aturan yang menjadi standar yang kami harapkan dalam code review:
 
-**Secara umum, reviewer sebaiknya cenderung menyetujui CL setelah CL tersebut jelas memperbaiki code health sistem secara keseluruhan, meskipun CL itu belum sempurna.**
+**Secara umum, reviewer sebaiknya cenderung menyetujui CL setelah CL tersebut jelas memperbaiki code health keseluruhan sistem yang sedang dikerjakan, meskipun CL itu belum sempurna.**
 
-Inilah prinsip _terutama_ di antara seluruh panduan code review.
+Inilah prinsip yang _paling utama_ di antara seluruh panduan code review.
 
-Tentu saja, ada batasannya. Misalnya, jika CL menambahkan fitur yang tidak diinginkan reviewer dalam sistemnya, reviewer tetap dapat menolak persetujuan meskipun kodenya dirancang dengan baik.
+Tentu saja, ada batasannya. Misalnya, jika CL menambahkan fitur yang tidak diinginkan reviewer dalam sistemnya, reviewer tentu dapat menolak memberi persetujuan meskipun kodenya dirancang dengan baik.
 
 Hal penting di sini adalah bahwa tidak ada kode yang “sempurna”&mdash;yang ada hanyalah kode yang _lebih baik_. Reviewer sebaiknya tidak menuntut penulis memoles setiap detail kecil dalam CL sebelum menyetujuinya. Sebaliknya, reviewer sebaiknya menyeimbangkan kebutuhan untuk terus maju dengan pentingnya perubahan yang mereka sarankan. Alih-alih mengejar kesempurnaan, reviewer sebaiknya mengejar _perbaikan berkelanjutan_. CL yang secara keseluruhan meningkatkan kemudahan pemeliharaan, keterbacaan, dan kemudahan memahami sistem tidak seharusnya tertunda berhari-hari atau berminggu-minggu hanya karena belum “sempurna”.
 
@@ -40,7 +40,7 @@ Catatan: Tidak ada bagian dalam dokumen ini yang membenarkan memasukkan CL yang 
 
 ## Mentoring
 
-Code review dapat berperan penting dalam mengajarkan hal baru kepada developer tentang bahasa, framework, atau prinsip umum desain software. Memberikan komentar yang membantu developer mempelajari hal baru selalu diperbolehkan. Berbagi pengetahuan merupakan bagian dari memperbaiki code health sistem dari waktu ke waktu. Namun, jika komentar Anda murni untuk pembelajaran dan tidak penting untuk memenuhi standar dalam dokumen ini, awali dengan "Nit: " atau tandai dengan cara lain bahwa penulis tidak wajib menanganinya dalam CL ini.
+Code review dapat berperan penting dalam mengajarkan hal baru kepada developer tentang bahasa pemrograman, framework, atau prinsip umum desain software. Memberikan komentar yang membantu developer mempelajari hal baru selalu diperbolehkan. Berbagi pengetahuan merupakan bagian dari memperbaiki code health sistem dari waktu ke waktu. Namun, jika komentar Anda murni untuk pembelajaran dan tidak penting untuk memenuhi standar dalam dokumen ini, awali dengan "Nit: " atau tandai dengan cara lain bahwa penulis tidak wajib menanganinya dalam CL ini.
 
 ## Prinsip {#principles}
 
@@ -48,7 +48,7 @@ Code review dapat berperan penting dalam mengajarkan hal baru kepada developer t
 
 * Untuk urusan style, [style guide](http://google.github.io/styleguide/) adalah acuan mutlak. Hal yang murni berkaitan dengan style, seperti whitespace, tetapi tidak diatur dalam style guide merupakan preferensi pribadi. Style sebaiknya konsisten dengan kode yang sudah ada. Jika belum ada style sebelumnya, terima pilihan penulis.
 
-* **Aspek desain software hampir tidak pernah sekadar persoalan style atau preferensi pribadi.** Aspek tersebut didasarkan pada prinsip yang mendasarinya dan sebaiknya dinilai berdasarkan prinsip itu, bukan semata-mata opini pribadi. Terkadang, ada beberapa pilihan yang valid. Jika penulis dapat menunjukkan, baik melalui data maupun prinsip engineering yang kuat, bahwa beberapa pendekatan sama-sama valid, reviewer sebaiknya menerima preferensi penulis. Jika tidak, pilihan ditentukan oleh prinsip standar desain software.
+* **Aspek desain software hampir tidak pernah sekadar persoalan style atau preferensi pribadi.** Aspek tersebut bertumpu pada prinsip-prinsip dasar dan sebaiknya dinilai berdasarkan prinsip itu, bukan semata-mata opini pribadi. Terkadang, ada beberapa pilihan yang valid. Jika penulis dapat menunjukkan, baik melalui data maupun prinsip engineering yang kuat, bahwa beberapa pendekatan sama-sama valid, reviewer sebaiknya menerima preferensi penulis. Jika tidak, pilihan ditentukan oleh prinsip standar desain software.
 
 * Jika tidak ada aturan lain yang berlaku, reviewer boleh meminta penulis konsisten dengan codebase saat ini, selama hal itu tidak memperburuk code health sistem secara keseluruhan.
 

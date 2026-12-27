@@ -18,7 +18,7 @@ CL kecil dan sederhana:
 
 - **Lebih cepat ditinjau.** Reviewer lebih mudah menyisihkan lima menit beberapa kali untuk meninjau CL kecil daripada menyediakan 30 menit sekaligus untuk satu CL besar.
 - **Ditinjau lebih menyeluruh.** Pada perubahan besar, reviewer dan penulis cenderung frustrasi karena banyaknya komentar terperinci yang terus berbalas—terkadang sampai hal penting terlewat atau ditinggalkan.
-- **Lebih kecil kemungkinannya menambahkan bug.** Karena perubahannya lebih sedikit, Anda dan reviewer lebih mudah menalar dampak CL serta mengetahui apakah ada bug baru.
+- **Lebih kecil kemungkinannya memunculkan bug.** Karena perubahannya lebih sedikit, Anda dan reviewer lebih mudah menalar dampak CL serta mengetahui apakah ada bug baru.
 - **Lebih sedikit pekerjaan terbuang jika ditolak.** Jika Anda menulis CL sangat besar lalu reviewer menyatakan arahnya secara keseluruhan salah, banyak usaha Anda terbuang.
 - **Lebih mudah di-merge.** Mengerjakan CL besar membutuhkan waktu lama, sehingga akan ada banyak konflik saat merge dan Anda perlu sering melakukan merge.
 - **Lebih mudah dirancang dengan baik.** Memoles desain dan code health perubahan kecil jauh lebih mudah daripada menyempurnakan seluruh detail perubahan besar.
@@ -54,7 +54,7 @@ Ada beberapa situasi ketika perubahan besar tidak terlalu bermasalah:
 
 ## Menulis CL Kecil secara Efisien {#efficiently}
 
-Jika Anda menulis CL kecil lalu menunggu reviewer menyetujuinya sebelum menulis CL berikutnya, banyak waktu akan terbuang. Karena itu, cari cara bekerja yang tidak membuat Anda terhambat saat menunggu review. Misalnya, kerjakan beberapa proyek sekaligus, cari reviewer yang bersedia segera tersedia, lakukan review langsung, lakukan pair programming, atau pecah CL dengan cara yang memungkinkan Anda langsung melanjutkan pekerjaan.
+Jika Anda menulis CL kecil lalu menunggu reviewer menyetujuinya sebelum menulis CL berikutnya, banyak waktu akan terbuang. Karena itu, cari cara bekerja yang tidak membuat Anda terhambat saat menunggu review. Misalnya, kerjakan beberapa proyek sekaligus, cari reviewer yang siap segera meninjau, lakukan review langsung, lakukan pair programming, atau pecah CL dengan cara yang memungkinkan Anda langsung melanjutkan pekerjaan.
 
 ## Memecah CL {#splitting}
 
@@ -66,13 +66,13 @@ Berikut beberapa strategi memecah pekerjaan menjadi beberapa CL.
 
 ### Menumpuk Perubahan yang Saling Melanjutkan {#stacking}
 
-Salah satu cara memecah CL tanpa menghambat pekerjaan adalah menulis satu CL kecil, mengirimkannya untuk review, lalu langsung menulis CL lain yang *berdasarkan* CL pertama. Sebagian besar sistem version control menyediakan cara untuk melakukannya.
+Salah satu cara memecah CL tanpa menghambat pekerjaan adalah menulis satu CL kecil, mengirimkannya untuk review, lalu langsung menulis CL lain yang *didasarkan pada* CL pertama. Sebagian besar sistem version control menyediakan cara untuk melakukannya.
 
 ### Memecah Berdasarkan Berkas {#splitting-files}
 
 Cara lain adalah membagi CL berdasarkan kelompok berkas yang membutuhkan reviewer berbeda, tetapi masing-masing tetap merupakan perubahan yang utuh dan mandiri.
 
-Contohnya, kirim satu CL untuk perubahan protocol buffer dan CL lain untuk perubahan kode yang menggunakan proto tersebut. CL proto harus dimasukkan sebelum CL kode, tetapi keduanya dapat ditinjau bersamaan. Jika melakukan ini, sebaiknya beri tahu kedua kelompok reviewer tentang CL lainnya agar mereka memahami konteks perubahan.
+Contohnya, kirim satu CL untuk perubahan protocol buffer dan CL lain untuk perubahan kode yang menggunakan proto tersebut. CL proto harus dimasukkan sebelum CL kode, tetapi keduanya dapat ditinjau bersamaan. Jika melakukan ini, mungkin ada baiknya Anda memberi tahu kedua kelompok reviewer tentang CL lainnya agar mereka memahami konteks perubahan.
 
 Contoh lain: kirim satu CL untuk perubahan kode dan CL lain untuk konfigurasi atau eksperimen yang menggunakan kode tersebut. Cara ini juga mempermudah rollback jika diperlukan karena berkas konfigurasi/eksperimen terkadang dikirim ke production lebih cepat daripada perubahan kode.
 
@@ -109,7 +109,7 @@ Namun, perapian kecil seperti memperbaiki nama variabel lokal dapat disertakan d
 
 <a id="test_code"></a> <!-- Keep previous permalink to avoid breaking old links. -->
 
-CL sebaiknya menyertakan kode test terkait. Ingat bahwa [ukuran kecil](#what-is-small) di sini merujuk pada gagasan bahwa CL harus terfokus, bukan sekadar jumlah baris.
+CL sebaiknya menyertakan kode test terkait. Ingat bahwa [ukuran kecil](#what-is-small) di sini merujuk pada gagasan bahwa CL sebaiknya terfokus, bukan sekadar jumlah baris.
 
 Semua perubahan Google diharapkan memiliki test.
 
@@ -120,7 +120,7 @@ Perubahan test yang *mandiri* dapat masuk lebih dahulu dalam CL terpisah, sepert
 * Memvalidasi kode yang sudah ada dan sudah dimasukkan dengan test baru.
     * Memastikan logika penting tercakup oleh test.
     * Meningkatkan keyakinan terhadap refactoring berikutnya pada kode yang terdampak. Misalnya, jika ingin melakukan refactoring pada kode yang belum tercakup test, memasukkan CL test *sebelum* CL refactoring dapat memvalidasi bahwa perilaku yang diuji tetap sama sebelum dan sesudah refactoring.
-* Melakukan refactoring pada kode test, misalnya memperkenalkan fungsi bantu.
+* Melakukan refactoring pada kode test, misalnya menambahkan fungsi bantu.
 * Menambahkan kode test framework yang lebih besar, misalnya integration test.
 
 ## Jangan Merusak Build {#break}
@@ -129,9 +129,9 @@ Jika memiliki beberapa CL yang saling bergantung, Anda perlu memastikan seluruh 
 
 ## Tidak Bisa Dibuat Cukup Kecil {#cant}
 
-Terkadang Anda menghadapi situasi ketika CL seolah *harus* besar. Ini sangat jarang benar. Penulis yang terbiasa membuat CL kecil hampir selalu dapat memecah fungsionalitas menjadi serangkaian perubahan kecil.
+Terkadang Anda menghadapi situasi ketika CL seolah *harus* besar. Kenyataannya, hal itu jarang sekali terjadi. Penulis yang terbiasa membuat CL kecil hampir selalu dapat memecah fungsionalitas menjadi serangkaian perubahan kecil.
 
-Sebelum menulis CL besar, pertimbangkan apakah CL yang hanya berisi refactoring terlebih dahulu dapat membuka jalan untuk implementasi yang lebih rapi. Diskusikan dengan rekan tim apakah ada yang punya gagasan untuk mengimplementasikan fungsionalitas tersebut melalui CL kecil.
+Sebelum menulis CL besar, pertimbangkan apakah mendahuluinya dengan CL yang hanya berisi refactoring dapat membuka jalan untuk implementasi yang lebih rapi. Diskusikan dengan rekan tim apakah ada yang punya gagasan untuk mengimplementasikan fungsionalitas tersebut melalui CL kecil.
 
 Jika semua pilihan ini gagal, yang seharusnya sangat jarang terjadi, minta persetujuan reviewer terlebih dahulu untuk meninjau CL besar agar mereka tahu apa yang akan datang. Dalam situasi ini, bersiaplah menjalani proses review yang lama, waspadai penambahan bug, dan lebih teliti dalam menulis test.
 

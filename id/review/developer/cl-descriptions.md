@@ -149,7 +149,7 @@ Peel the banana before eating.
 
 ## Deskripsi CL yang Dihasilkan Tool
 
-Sebagian CL dihasilkan oleh tool. Sebisa mungkin, deskripsinya juga mengikuti saran di sini: baris pertama singkat, terfokus, dan dapat berdiri sendiri; isi deskripsi memuat detail informatif yang membantu reviewer dan pencari kode di masa depan memahami dampak setiap CL.
+Sebagian CL dihasilkan oleh tool. Sebisa mungkin, deskripsinya sebaiknya juga mengikuti saran di sini: baris pertama singkat, terfokus, dan dapat berdiri sendiri; isi deskripsi memuat detail informatif yang membantu reviewer dan pencari kode di masa depan memahami dampak setiap CL.
 
 <a id="review-the-description-before-submitting-the-cl"></a>
 

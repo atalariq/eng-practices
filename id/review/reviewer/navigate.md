@@ -30,7 +30,7 @@ Misalnya, Anda dapat mengatakan, “Sepertinya Anda sudah berusaha keras mengerj
 
 Perhatikan bahwa reviewer bukan hanya menolak CL dan memberikan alternatif, tetapi juga melakukannya dengan *sopan*. Kesopanan seperti ini penting karena kami ingin menunjukkan bahwa kami saling menghormati sebagai developer, sekalipun tidak sependapat.
 
-Jika Anda menerima lebih dari beberapa CL yang berisi perubahan yang tidak diinginkan, pertimbangkan memperbaiki proses pengembangan tim atau proses yang dipublikasikan bagi kontributor eksternal, agar komunikasi lebih banyak dilakukan sebelum CL ditulis. Lebih baik mengatakan “tidak” sebelum seseorang menghabiskan banyak usaha untuk pekerjaan yang kemudian harus dibuang atau ditulis ulang secara besar-besaran.
+Jika Anda sudah beberapa kali menerima CL yang berisi perubahan yang tidak diinginkan, pertimbangkan memperbaiki proses pengembangan tim atau proses yang dipublikasikan bagi kontributor eksternal, agar komunikasi lebih banyak dilakukan sebelum CL ditulis. Lebih baik mengatakan “tidak” sebelum seseorang menghabiskan banyak usaha untuk pekerjaan yang kemudian harus dibuang atau ditulis ulang secara besar-besaran.
 
 ## Langkah Kedua: Periksa Bagian Utama CL {#step_two}
 
@@ -41,7 +41,7 @@ Jika menemukan masalah desain besar pada bagian ini, segera kirim komentarnya, m
 Ada dua alasan utama mengapa komentar tentang masalah desain besar perlu segera dikirim:
 
 - Developer sering mengirim CL, lalu langsung memulai pekerjaan baru yang bergantung pada CL itu sambil menunggu review. Jika CL yang Anda tinjau memiliki masalah desain besar, mereka juga harus mengerjakan ulang CL berikutnya. Temukan masalah tersebut sebelum terlalu banyak pekerjaan tambahan dibangun di atas desain yang bermasalah.
-- Perubahan desain besar membutuhkan waktu lebih lama daripada perubahan kecil. Hampir semua developer memiliki tenggat. Agar tenggat terpenuhi sekaligus kualitas kode terjaga, developer perlu mulai mengerjakan ulang bagian besar CL sesegera mungkin.
+- Perubahan desain besar membutuhkan waktu lebih lama daripada perubahan kecil. Hampir semua developer memiliki tenggat. Agar tenggat terpenuhi sekaligus kualitas kode terjaga, developer perlu memulai pengerjaan ulang besar pada CL sesegera mungkin.
 
 ## Langkah Ketiga: Periksa Sisa CL dalam Urutan yang Sesuai {#step_three}
 

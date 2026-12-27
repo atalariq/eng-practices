@@ -39,9 +39,9 @@ Salah satu hal yang terlihat dari contoh “baik” di atas adalah bahwa komenta
 
 **Secara umum, memperbaiki CL merupakan tanggung jawab developer, bukan reviewer.** Anda tidak diwajibkan merancang solusi secara terperinci atau menulis kode untuk developer.
 
-Namun, ini tidak berarti reviewer sebaiknya tidak membantu. Secara umum, seimbangkan antara menunjukkan masalah dan memberikan arahan langsung. Menunjukkan masalah lalu membiarkan developer memutuskan solusinya sering membantu developer belajar dan memudahkan code review. Cara ini juga dapat menghasilkan solusi lebih baik karena developer lebih dekat dengan kode tersebut daripada reviewer.
+Namun, ini tidak berarti reviewer boleh bersikap tidak membantu. Secara umum, seimbangkan antara menunjukkan masalah dan memberikan arahan langsung. Menunjukkan masalah lalu membiarkan developer memutuskan solusinya sering membantu developer belajar dan memudahkan code review. Cara ini juga dapat menghasilkan solusi lebih baik karena developer lebih dekat dengan kode tersebut daripada reviewer.
 
-Namun, terkadang instruksi langsung, saran, atau bahkan kode lebih membantu. Tujuan utama code review adalah menghasilkan CL sebaik mungkin. Tujuan lainnya adalah meningkatkan keterampilan developer agar seiring waktu mereka semakin sedikit memerlukan review.
+Namun, terkadang instruksi langsung, saran, atau bahkan kode lebih membantu. Tujuan utama code review adalah menghasilkan CL sebaik mungkin. Tujuan sekundernya adalah meningkatkan keterampilan developer agar seiring waktu mereka semakin sedikit memerlukan review.
 
 Ingat bahwa orang belajar melalui penguatan atas hal yang sudah mereka lakukan dengan baik, bukan hanya dari hal yang masih bisa diperbaiki. Jika Anda menemukan sesuatu yang disukai dalam CL, komentari juga! Misalnya, developer merapikan algoritma yang berantakan, menambahkan test coverage yang patut dicontoh, atau Anda sebagai reviewer mempelajari sesuatu dari CL itu. Seperti pada komentar lain, sertakan [alasan](#why) Anda menyukainya agar developer semakin terdorong melanjutkan praktik baik tersebut.
 
@@ -63,6 +63,6 @@ Cara ini memperjelas maksud review dan membantu penulis memprioritaskan komentar
 
 Jika Anda meminta developer menjelaskan kode yang tidak Anda pahami, biasanya hal itu sebaiknya menghasilkan **penulisan ulang kode agar lebih jelas**. Terkadang, menambahkan komentar pada kode juga merupakan respons yang tepat, selama komentar tersebut tidak sekadar menjelaskan kode yang terlalu kompleks.
 
-**Penjelasan yang hanya ditulis dalam tool code review tidak membantu pembaca kode berikutnya.** Cara ini hanya dapat diterima dalam beberapa keadaan, misalnya ketika Anda meninjau bagian yang kurang dikenal dan developer menjelaskan sesuatu yang sebenarnya sudah diketahui pembaca pada umumnya.
+**Penjelasan yang hanya ditulis dalam tool code review tidak membantu pembaca kode berikutnya.** Cara ini hanya dapat diterima dalam beberapa keadaan, misalnya ketika Anda meninjau bagian yang kurang Anda kenal dan developer menjelaskan sesuatu yang sebenarnya sudah diketahui pembaca pada umumnya.
 
 Berikutnya: [Menghadapi Penolakan dalam Code Review](pushback.md)

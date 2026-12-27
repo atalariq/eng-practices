@@ -12,7 +12,7 @@ title: "Panduan Penulis CL untuk Menjalani Code Review"
 
 # Panduan Penulis CL untuk Menjalani Code Review
 
-Halaman-halaman di bagian ini berisi praktik terbaik bagi developer yang menjalani code review. Panduan ini seharusnya membantu Anda melewati review dengan lebih cepat dan memperoleh hasil yang lebih berkualitas. Anda tidak harus membaca semuanya, tetapi panduan ini ditujukan bagi setiap developer Google. Banyak orang merasa terbantu setelah membaca seluruhnya.
+Halaman-halaman di bagian ini berisi praktik terbaik bagi developer yang menjalani code review. Panduan ini seharusnya membantu Anda menuntaskan review dengan lebih cepat dan memperoleh hasil yang lebih berkualitas. Anda tidak harus membaca semuanya, tetapi panduan ini ditujukan bagi setiap developer Google. Banyak orang merasa terbantu setelah membaca seluruhnya.
 
 - [Menulis Deskripsi CL yang Baik](cl-descriptions.md)
 - [CL Berukuran Kecil](small-cls.md)
